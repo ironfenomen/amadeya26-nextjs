@@ -1,0 +1,146 @@
+{
+  "name": "Римиханова Луиза Римихановна",
+  "path": "/speczialisty/rimikhanova-luiza-rimikhanovna/",
+  "photo": "/doctors/rimikhanova-luiza-rimikhanovna/portrait",
+  "profile": "https://prodoctorov.ru/stavropol/vrach/634527-rimihanova/",
+  "booking": "https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&employeeId=634527",
+  "age": "",
+  "experience": "17 лет",
+  "education": [
+    {
+      "year": 2009,
+      "subject": "Педиатрия",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Базовое образование",
+      "training": false
+    },
+    {
+      "year": 2011,
+      "subject": "Урология",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Ординатура",
+      "training": false
+    },
+    {
+      "year": 2017,
+      "subject": "Урология",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Повышение квалификации",
+      "training": true
+    },
+    {
+      "year": 2020,
+      "subject": "Ультразвуковая диагностика",
+      "school": "Учебный центр «Профи»",
+      "kind": "Повышение квалификации",
+      "training": true
+    },
+    {
+      "year": 2020,
+      "subject": "Урология",
+      "school": "Межрегиональный Научно-Технический Университет",
+      "kind": "Повышение квалификации",
+      "training": true
+    },
+    {
+      "year": 2020,
+      "subject": "«Урология», Межрегиональный научно-технический университет, г. Рязань",
+      "school": "",
+      "kind": "",
+      "training": true
+    }
+  ],
+  "specialty": "Уролог",
+  "service": {
+    "label": "Приём уролога",
+    "price": 2500,
+    "minutes": null
+  },
+  "summary": "Луиза Римихановна консультирует при инфекциях мочевых путей, камнях в почках, хроническом простатите и варикоцеле.",
+  "directions": [],
+  "consultationNotes": [],
+  "qualifications": [
+    "уролог",
+    "андролог",
+    "детский андролог",
+    "детский уролог"
+  ],
+  "specialties": [
+    "уролог",
+    "андролог"
+  ],
+  "practice": [
+    {
+      "title": "Мочевой пузырь и почки",
+      "items": [
+        "Острый или хронический цистит, инфекция мочевых путей, камни и кисты почек."
+      ]
+    },
+    {
+      "title": "Мужское здоровье",
+      "items": [
+        "Консультация по поводу хронического простатита или варикоцеле."
+      ]
+    }
+  ],
+  "consultations": [
+    {
+      "key": "service-11758",
+      "specialty": "уролог",
+      "label": "Приём уролога",
+      "visitType": "",
+      "age": "",
+      "price": 2500,
+      "minutes": null
+    },
+    {
+      "key": "service-11759",
+      "specialty": "андролог",
+      "label": "Приём андролога",
+      "visitType": "",
+      "age": "",
+      "price": 2500,
+      "minutes": null
+    }
+  ],
+  "procedures": [
+    {
+      "key": "service-11762",
+      "specialty": "уролог",
+      "label": "Комплексное исследование (ТРУЗИ предстательной железы, УЗИ мочевого пузыря)",
+      "visitType": "",
+      "age": "",
+      "price": 2000,
+      "minutes": 15
+    },
+    {
+      "key": "service-11761",
+      "specialty": "уролог",
+      "label": "Комплексное исследование (ТРУЗИ предстательной железы, УЗИ мочевого пузыря, УЗИ органов мошонки)",
+      "visitType": "",
+      "age": "",
+      "price": 3000,
+      "minutes": 20
+    },
+    {
+      "key": "service-11760",
+      "specialty": "уролог",
+      "label": "ТРУЗИ (трансректальное УЗИ) предстательной железы",
+      "visitType": "",
+      "age": "",
+      "price": 1500,
+      "minutes": 15
+    },
+    {
+      "key": "service-5141",
+      "specialty": "уролог",
+      "label": "УЗИ органов мошонки",
+      "visitType": "",
+      "age": "",
+      "price": 1500,
+      "minutes": 15
+    }
+  ],
+  "featured": "service-11758",
+  "reviews": []
+}

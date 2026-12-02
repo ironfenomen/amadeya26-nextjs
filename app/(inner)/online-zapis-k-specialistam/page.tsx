@@ -41,8 +41,8 @@ const pageContent = `
 <p>					<a href="https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=151413&#038;source=4" target="_blank" rel="nofollow"><br />
 									Записаться<br />
 					</a></p></div>
-<div class="a26-doc-card"><figure><a href="https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=390801" tabindex="-1"><img loading="lazy" decoding="async" width="800" height="800" src="/wp-content/uploads/2023/03/photo_2023-03-18_20-01-54.jpg.webp" alt="" /></a></figure>
-<h3><a href="https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=390801">Фоменко Оксана Анатольевна</a></h3>
+<div class="a26-doc-card"><figure><a href="https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=361490&#038;source=4" tabindex="-1"><img loading="lazy" decoding="async" width="800" height="800" src="/wp-content/uploads/2023/03/photo_2023-03-18_20-01-54.jpg.webp" alt="" /></a></figure>
+<h3><a href="https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=361490&#038;source=4">Фоменко Оксана Анатольевна</a></h3>
 <p>Дерматолог • венеролог<br />
 <P>Стаж 20 лет</p>
 <p>					<a href="https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=361490&#038;source=4" target="_blank" rel="nofollow"><br />
@@ -167,11 +167,11 @@ const pageContent = `
 <p>					<a href="https://booking.medflex.ru?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=1068600&#038;source=4%20" target="_blank" rel="nofollow"><br />
 									Записаться<br />
 					</a></p></div>
-<div class="a26-doc-card"><figure><a href="https://booking.medflex.ru?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=14987&#038;source=4" tabindex="-1"><img referrerpolicy="no-referrer" decoding="async" src="/images/ext/bobrova_square.jpg" title="" alt="" loading="lazy" /></a></figure>
-<h3><a href="https://booking.medflex.ru?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=14987&#038;source=4">Боброва Александра Николаевна</a></h3>
+<div class="a26-doc-card"><figure><a href="https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=14987&#038;source=4" tabindex="-1"><img referrerpolicy="no-referrer" decoding="async" src="/images/ext/bobrova_square.jpg" title="" alt="" loading="lazy" /></a></figure>
+<h3><a href="https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=14987&#038;source=4">Боброва Александра Николаевна</a></h3>
 <p>Психотерапевт • Психолог •Психиатр<br />
 <P>Стаж 21 год.</p>
-<p>					<a href="https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=553756&#038;source=4" target="_blank" rel="nofollow"><br />
+<p>					<a href="https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=14987&#038;source=4" target="_blank" rel="nofollow"><br />
 									Записаться<br />
 					</a></p></div>
 <div class="a26-doc-card"><figure><a href="https://booking.medflex.ru?user=d08403255205cfe5edb04db2691b5e68&#038;employeeId=1225238&#038;source=4%20" tabindex="-1"><img loading="lazy" decoding="async" width="300" height="300" src="/wp-content/uploads/2025/02/2896470-540802-magomedova_square.jpg.webp" alt="" /></a></figure>

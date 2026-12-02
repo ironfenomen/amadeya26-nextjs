@@ -1,0 +1,84 @@
+{
+  "name": "Тяпкина Анжелика Шахсаваровна",
+  "path": "/speczialisty/tyapkina-anzhelika-shakhsavarovna/",
+  "photo": "/doctors/tyapkina-anzhelika-shakhsavarovna/portrait",
+  "profile": "https://prodoctorov.ru/stavropol/vrach/943720-tyapkina/",
+  "booking": "https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&employeeId=943720&source=4",
+  "age": "С 18 лет",
+  "experience": "12 лет",
+  "education": [
+    {
+      "year": 2014,
+      "subject": "Лечебное дело",
+      "school": "Ставропольский государственный медицинский университет",
+      "kind": "Базовое образование",
+      "training": false
+    },
+    {
+      "year": 2015,
+      "subject": "Терапия",
+      "school": "Ставропольский государственный медицинский университет",
+      "kind": "Интернатура",
+      "training": false
+    },
+    {
+      "year": 2021,
+      "subject": "Кардиология",
+      "school": "Ставропольский государственный медицинский университет",
+      "kind": "",
+      "training": false
+    }
+  ],
+  "specialty": "Кардиолог",
+  "service": null,
+  "summary": "Анжелика Шахсаваровна консультирует при повышенном давлении, высоком холестерине, нарушениях ритма и ишемической болезни сердца.",
+  "directions": [],
+  "consultationNotes": [],
+  "qualifications": [
+    "кардиолог"
+  ],
+  "specialties": [
+    "кардиолог"
+  ],
+  "practice": [
+    {
+      "title": "Давление и риск сердечно-сосудистых заболеваний",
+      "items": [
+        "Повышенное артериальное давление или высокий уровень холестерина.",
+        "Наблюдение при ишемической болезни сердца и после инфаркта."
+      ]
+    },
+    {
+      "title": "Сердечный ритм",
+      "items": [
+        "Перебои в работе сердца, в том числе при фибрилляции предсердий."
+      ]
+    }
+  ],
+  "consultations": [
+    {
+      "key": "consultation-1",
+      "specialty": "кардиолог",
+      "label": "Консультация кардиолога",
+      "visitType": "",
+      "age": "С 18 лет",
+      "price": null,
+      "minutes": null
+    }
+  ],
+  "procedures": [],
+  "featured": "consultation-1",
+  "reviews": [
+    {
+      "author": "Пациент +7 968 26XXXXX",
+      "date": "2026-11-04",
+      "source": "https://prodoctorov.ru/stavropol/vrach/943720-tyapkina/",
+      "sections": [
+        {
+          "label": "История пациента",
+          "text": "Отличный кардиолог! Профессиональный, внимательный, тактичный. Приём прошёл без спешки: Анжелика Шахсаваровна подробно расспросила, объяснила результаты ЭКГ и дала чёткие рекомендации. Никакого навязывания лишних обследований. Очень довольна визитом, рекомендую."
+        }
+      ]
+    }
+  ]
+}

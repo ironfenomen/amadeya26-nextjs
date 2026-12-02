@@ -7,13 +7,14 @@ const pageContent = `
     <div class="container">
                     <article id="post-6357" class="post-6357 page type-page status-publish hentry">
                 <header class="entry-header">
-                    <h1 class="entry-title">Услуги клиники Амадея в Ставрополе</h1>
+                    <h1 class="entry-title">Услуги клиники Амадея в Ставрополе</h1><p><a href='/podderzhka-uchastnikov-svo/'>Социальная программа «Рядом с вами»</a></p>
                 </header>
 
                 <div class="entry-content">
 <h2>Лечение зависимостей</h2>
 <p>Лечение зависимостей – это комплексный процесс, включающий медицинскую помощь, психотерапию и социальную реабилитацию. Наша цель – помочь пациентам вернуться к здоровой и полноценной жизни.</p>
 <p><a href="/lechenie-zavisimostei-v-stavropole-2/"><br> Узнать подробнее<br></a></p>
+<p><a href="/vyezd-vracha-narkologa-na-dom/">Выездная консультация врача-нарколога: стоимость и условия</a></p>
 <h2>Психиатрия</h2>
 <p>это область медицины, которая занимается диагностикой, лечением и профилактикой психических расстройств. В нашей клинике работают опытные психиатры, которые помогут вам или вашему близкому человеку справиться с эмоциональными трудностями и восстановить душевное равновесие.</p>
 <p><a href="/psihiatricheskaya-pomoshh-v-stavropole/"><br> Записаться на консультацию<br></a></p>
@@ -55,7 +56,7 @@ const pageContent = `
 <h4>E-mail:</h4>
 <ul><li><a href="mailto:litehstavlab@gmail.com"><br> litehstavlab@gmail.com<br></a></li></ul>
 <h4>Соц. сети:</h4>
-<ul><li><a href="https://vk.com/amadeya26"><br> vkontakte<br></a></li><li><a href="https://t.me/amadeya26"><br> Telegram<br></a></li><li><a href="https://wa.me/79888641010"><br> WhatsApp<br></a></li></ul>
+<ul><li><a href="https://vk.ru/amadeya26"><br> vkontakte<br></a></li><li><a href="https://t.me/amadeyastav"><br> Telegram<br></a></li><li><a href="https://wa.me/79888641010"><br> WhatsApp<br></a></li></ul>
 <p><a href="https://prodoctorov.ru/stavropol/lpu/78673-liteh/" target="_blank"><br><img referrerpolicy="no-referrer" loading="lazy" title="ПроДокторов - Лаборатория «Литех», Ставрополь" alt="ПроДокторов - Лаборатория «Литех», Ставрополь" src="/images/ext/pd-recommend-liteh-240.png"></a></p>
 <p>Номер лицензии: Л041-01197-26/00327766</p>
 <p>Информация, предоставленная на сайте носит ознакомительный характер и не является публичной офертой. Для получения подробной информации обращайтесь к администраторам клиники. До проведения процедур необходима консультация врача.</p>

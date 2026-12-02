@@ -1,147 +1,37 @@
 import type { Metadata } from "next";
 
-const pageContent = `<main class="page-content service-page">
-    <div class="container">
-        <div class="service-layout">
-            <div class="service-main">
-                <nav class="breadcrumbs">
-                    <a href="/">Главная</a>
-                    <span class="breadcrumb-separator">/</span>
-                    <a href="/lechenie-zavisimostei-v-stavropole/">Лечение зависимостей</a>
-                    <span class="breadcrumb-separator">/</span>
-                    <span class="breadcrumb-current">Выезд врача-нарколога на дом</span>
-                </nav>
-
-                <section class="service-hero">
-                    <div class="service-hero-content">
-                        <h1 class="service-title">Выезд врача-нарколога на дом</h1>
-                        <p class="service-description">Экстренная помощь и поддержка на дому. Конфиденциально, быстро, профессионально.</p>
-                        <a href="tel:+79888641010" class="service-call-button">Позвонить</a>
-                    </div>
-                    
-                </section>
-
-                <section class="service-why">
-                    <h2 class="service-section-title">Когда вызывают на дом?</h2>
-                    <p class="service-text">Острое состояние, абстиненция, невозможность приехать в клинику, 
-                    необходимость экстренной помощи и наблюдения.</p>
-                    <p class="service-text">
-                        Выезд врача-нарколога на дом — это экстренная медицинская помощь, которая предоставляется в ситуациях, 
-                        когда пациент не может самостоятельно добраться до клиники. Эта услуга особенно важна при острых состояниях, 
-                        тяжёлой абстиненции, затяжных запоях или когда пациент находится в критическом состоянии.
-                    </p>
-                    <p class="service-text">
-                        Наш врач-нарколог приезжает на дом в кратчайшие сроки, имея при себе все необходимые медикаменты и 
-                        оборудование для оказания экстренной помощи. Мы понимаем, что в кризисных ситуациях важна каждая минута, 
-                        поэтому обеспечиваем максимально быстрое реагирование на вызов.
-                    </p>
-                    <button type="button" class="service-booking-button">Заказать обратный звонок</button>
-                </section>
-
-                <section class="service-individual">
-                    <h2 class="service-section-title">Что включает выезд</h2>
-                    <p class="service-text">Осмотр, первичная терапия, снятие интоксикации, рекомендации и 
-                    при необходимости — транспортировка в стационар.</p>
-                    <p class="service-text">
-                        При выезде на дом врач-нарколог проводит полный комплекс мероприятий по оказанию экстренной помощи. 
-                        Специалист осматривает пациента, оценивает его состояние, измеряет жизненные показатели и при необходимости 
-                        проводит первичную детоксикацию прямо на месте.
-                    </p>
-                    <p class="service-text">
-                        Врач вводит необходимые медикаменты для снятия симптомов абстиненции, стабилизации состояния и снижения 
-                        риска осложнений. После оказания экстренной помощи специалист даёт рекомендации по дальнейшему лечению и, 
-                        при необходимости, организует транспортировку пациента в стационар для продолжения лечения.
-                    </p>
-                    <button type="button" class="service-booking-button">Записаться на приём</button>
-                </section>
-
-                <section class="service-individual">
-                    <h2 class="service-section-title">Что делает врач на выезде</h2>
-                    <p class="service-text">
-                        При выезде на дом врач-нарколог выполняет следующие процедуры:
-                    </p>
-                    <ul class="service-list">
-                        <li>Осмотр пациента и оценка его физического состояния</li>
-                        <li>Измерение артериального давления, пульса, температуры</li>
-                        <li>Оценка степени интоксикации и абстиненции</li>
-                        <li>Внутривенное введение детоксикационных растворов</li>
-                        <li>Введение препаратов для снятия симптомов абстиненции</li>
-                        <li>Стабилизация сердечно-сосудистой и нервной систем</li>
-                        <li>Консультация родственников по уходу за пациентом</li>
-                        <li>Назначение дальнейшего лечения и рекомендации</li>
-                        <li>Организация транспортировки в стационар (при необходимости)</li>
-                    </ul>
-                </section>
-            </div>
-
-            <!-- Боковая панель -->
-            <aside class="service-sidebar">
-                <div class="specialist-list">
-                    <!-- Специалист (существующий) -->
-                    <div class="specialist-card">
-                        <div class="specialist-image">
-                        <img loading="lazy" decoding="async" src="/wp-content/themes/amadeya-redesign/assets/img/kron.jpg" alt="Крон Елена Ивановна" class="specialist-photo">
-                    </div>
-                    <div class="specialist-info">
-                        <h3 class="specialist-name">Крон Елена Ивановна</h3>
-                        <p class="specialist-title">Психиатр, гирудотерапевт, нарколог, психотерапевт</p>
-                        <p class="specialist-experience">Стаж 32 года</p>
-                    </div>
-                </div>
-                    <!-- Плейсхолдер для добавления врача -->
-                    <div class="specialist-card">
-                        <div class="specialist-image">
-                            <img loading="lazy" decoding="async" src="/wp-content/themes/amadeya-redesign/assets/img/mutaeva.jpg" alt="Мутаева Ольга Юрьевна" class="specialist-photo">
-                        </div>
-                        <div class="specialist-info">
-                            <h3 class="specialist-name">Мутаева Ольга Юрьевна</h3>
-                            <p class="specialist-title">Психиатр, клинический психолог, нарколог, психолог, психотерапевт, рефлексотерапевт</p>
-                            <p class="specialist-experience">Стаж 21 год</p>
-                        </div>
-                    </div>
-
-                    <!-- Плейсхолдер для добавления врача -->
-                    <div class="specialist-card">
-                        <div class="specialist-image">
-                            <img loading="lazy" decoding="async" src="/wp-content/themes/amadeya-redesign/assets/img/denisenko.jpg" alt="Денисенко Игорь Александрович" class="specialist-photo">
-                        </div>
-                        <div class="specialist-info">
-                            <h3 class="specialist-name">Денисенко Игорь Александрович</h3>
-                            <p class="specialist-title">Психиатр, нарколог, психотерапевт</p>
-                            <p class="specialist-experience">Стаж 17 лет</p>
-                        </div>
-                    </div>
-
-                    <!-- Плейсхолдер для добавления врача -->
-                    <div class="specialist-card">
-                        <div class="specialist-image">
-                            <img loading="lazy" decoding="async" src="/wp-content/themes/amadeya-redesign/assets/img/vodolazhski.jpg" alt="Водолажский Андрей Федорович" class="specialist-photo">
-                        </div>
-                        <div class="specialist-info">
-                            <h3 class="specialist-name">Водолажский Андрей Федорович</h3>
-                            <p class="specialist-title">Психотерапевт, нарколог</p>
-                            <p class="specialist-experience">Стаж 37 лет</p>
-                        </div>
-                    </div>
-                </div>
-            </aside>
-        </div>
-    </div>
-</main>`;
+const pageContent = `<main class="page-content service-page homevisit697"><div class="container">
+<nav class="breadcrumbs"><a href="/">Главная</a><span>/</span><a href="/lechenie-zavisimostei-v-stavropole/">Лечение зависимостей</a><span>/</span><span>Нарколог на дом</span></nav>
+<section class="hv-hero"><div><p class="hv-eyebrow">Амадея · Выездная консультация</p><h1>Врач-нарколог на дом в Ставрополе</h1><p class="hv-lead">Консультация специалиста и дальнейший маршрут лечения — без поездки в клинику.</p><p>Выезды круглосуточно: Ставрополь и радиус 150 км. Возможность выезда по вашему адресу и доступное время уточняйте при обращении.</p><a class="service-call-button" href="tel:+79888641010">Позвонить в клинику</a></div><div class="hv-price"><span class="hv-eyebrow">Стоимость консультации с выездом</span><strong>от 10 000 ₽</strong><p>Консультация врача и построение дальнейшего маршрута лечения. Возможность и состав дополнительной помощи согласуйте до подтверждения выезда.</p><div class="hv-divider"></div><p>Стоимость зависит от врача и дальности выезда. До подтверждения вызова согласуйте специалиста, время, итоговую сумму и порядок оплаты. Если нужна дополнительная помощь, обсудите её возможность, состав и полную стоимость до подтверждения выезда.</p><button type="button" class="service-booking-button">Уточнить условия выезда</button><small>Обратный звонок — для неэкстренных обращений.</small></div></section>
+<nav class="hv-jump" aria-label="На этой странице"><a href="#visit-scope">Что входит</a><a href="#visit-steps">Как согласовать выезд</a><a href="#visit-questions">Вопросы и ответы</a><a href="#visit-contact">Связаться с клиникой</a></nav>
+<section id="visit-steps" class="hv-section"><p class="hv-eyebrow">Понятный порядок обращения</p><h2>Сначала согласуем условия</h2><div class="hv-grid"><article><span class="hv-number">01</span><h3>Расскажите о запросе</h3><p>Позвоните в клинику. Сообщите точный адрес, контактный номер и причину обращения: нужна консультация и план дальнейших действий или вы хотите обсудить помощь при запое. Это разные запросы — обозначьте свой до согласования выезда.</p></article><article><span class="hv-number">02</span><h3>Уточните возможность выезда</h3><p>Администратор уточнит доступного врача, время и возможность выезда по вашему адресу.</p></article><article><span class="hv-number">03</span><h3>Согласуйте стоимость</h3><p>До подтверждения выезда согласуйте итоговую цену консультации, её состав и порядок оплаты. Если обсуждаются дополнительные услуги, попросите назвать их отдельно и уточнить полную сумму.</p></article></div></section>
+<section id="visit-scope" class="hv-section hv-purpose"><div><p class="hv-eyebrow">Состав услуги</p><h2>Что согласовать до выезда</h2></div><div><p>Здесь описана выездная консультация врача и построение дальнейшего маршрута лечения. Если запрос связан с выводом из запоя, детоксикацией или капельницей, обозначьте его при звонке: это не то же самое, что консультация.</p><p>Не считайте процедуры включёнными без отдельного согласования. До подтверждения выезда уточните возможность, состав и полную стоимость дополнительной помощи. Само обращение за консультацией не подтверждает доступность процедур.</p></div></section>
+<section class="hv-section hv-purpose"><div><p class="hv-eyebrow">Выберите формат обращения</p><h2>Плановый приём — отдельно</h2></div><div><p>Нужен плановый приём в клинике? <a href="/online-zapis-k-specialistam/">Запись к специалистам</a> оформляется отдельно. Больше о направлении — в разделе <a href="/lechenie-zavisimostei-v-stavropole/">«Лечение зависимостей»</a>.</p></div></section>
+<section id="visit-questions" class="hv-section"><p class="hv-eyebrow">Перед обращением</p><h2>Частые вопросы о выезде</h2><div class="hv-faq"><details open><summary>Можно ли вызвать врача ночью?</summary><p>Выездные консультации проводятся круглосуточно. Доступного врача и время выезда уточните по телефону: круглосуточный формат не означает обещания немедленного приезда.</p></details><details><summary>Выезжает ли врач за пределы Ставрополя?</summary><p>Зона выезда — Ставрополь и радиус 150 км. Назовите точный адрес: возможность выезда и его стоимость нужно согласовать.</p></details><details><summary>Как узнать полную стоимость?</summary><p>Выездная консультация — от 10 000 ₽. Итоговая сумма зависит от врача и дальности выезда. Назовите адрес и запрос; до подтверждения вызова согласуйте состав помощи, полную стоимость и порядок оплаты.</p></details><details><summary>Как согласовать помощь помимо консультации?</summary><p>Сообщите при звонке, какая помощь нужна. Не считайте процедуры включёнными без отдельного согласования: до подтверждения выезда уточните их возможность, состав и полную стоимость. Указанная цена «от» относится к выездной консультации врача и построению маршрута лечения, а не подтверждает набор процедур.</p></details><details><summary>Что сообщить при звонке?</summary><p>Подготовьте адрес и контактный номер. Опишите запрос и уточните специалиста, время, стоимость, состав консультации и порядок оплаты.</p></details></div></section>
+<section id="visit-contact" class="hv-contact"><div><p class="hv-eyebrow">Согласуем ваш следующий шаг</p><h2>Уточните возможность выезда</h2><p>Адрес, время и стоимость — в разговоре с клиникой.</p><a class="hv-phone" href="tel:+79888641010">8 (988) 864-10-10</a></div><div><button type="button" class="service-booking-button">Заказать обратный звонок</button><p>Неэкстренное обращение</p><a href="/kontakty/">Контакты и адрес клиники →</a></div></section>
+</div></main>`;
 
 export const metadata: Metadata = {
-  title: "Вызов нарколога на дом в Ставрополе — круглосуточно | Амадея",
-  description: "Врач-нарколог приедет на дом круглосуточно: осмотр, детоксикация и снятие интоксикации на месте, помощь при запое и тяжёлой абстиненции. ☎ 8 (988) 864-10-10",
+  title: "Выезд врача-нарколога на дом в Ставрополе | Амадея",
+  description: "Выездная консультация врача-нарколога в Ставрополе: уточните возможность выезда, стоимость и доступное время по телефону 8 (988) 864-10-10.",
   alternates: { canonical: "https://amadeya26.ru/vyezd-vracha-narkologa-na-dom/" },
-  openGraph: { locale: "ru_RU", type: "website", title: "Вызов нарколога на дом в Ставрополе — круглосуточно | Амадея", url: "https://amadeya26.ru/vyezd-vracha-narkologa-na-dom/", siteName: "Медицинский центр Амадея в Ставрополе" },
+  openGraph: { locale: "ru_RU", type: "website", title: "Выезд врача-нарколога на дом в Ставрополе | Амадея", url: "https://amadeya26.ru/vyezd-vracha-narkologa-na-dom/", siteName: "Медицинский центр Амадея в Ставрополе" },
 };
 
 export default function ServicePage() {
   return (
     <>
+      <style>{`
+.homevisit697 *{box-sizing:border-box}.homevisit697{padding:160px 0 12px!important}.homevisit697 .container{max-width:1280px}.homevisit697 .breadcrumbs{margin:0 0 36px;display:flex;flex-wrap:wrap;gap:10px;font-size:13px}.homevisit697 h1{font-size:clamp(36px,4vw,58px);line-height:1.09;font-weight:400;margin:12px 0 24px;max-width:740px}.homevisit697 h2{font-size:clamp(30px,3vw,42px);line-height:1.15;font-weight:400;margin:10px 0 24px}.homevisit697 h3{font-size:24px;line-height:1.2;margin:16px 0}.homevisit697 p{font-size:17px;line-height:1.65;margin:0 0 18px;color:#c4d2da}.homevisit697 a:not(.service-call-button){color:#e8c36b}.homevisit697 .hv-eyebrow{font-family:Arial,sans-serif;font-size:12px;letter-spacing:1.7px;text-transform:uppercase;color:#e8c36b;margin:0 0 12px}.hv-hero{display:grid;grid-template-columns:1.35fr 1fr;gap:64px;align-items:center;padding:10px 0 40px}.homevisit697 .hv-lead{font-size:21px;line-height:1.5;color:#edf1f3}.hv-price{background:#102d40;border:1px solid #426074;border-top:3px solid #d9b35d;padding:32px;border-radius:6px}.hv-price strong{display:block;font-family:Georgia,serif;font-size:44px;color:#f3d58a;font-weight:400;margin:14px 0 18px}.hv-divider{border-top:1px solid #426074;margin:22px 0}.hv-price small{display:block;margin-top:15px;line-height:1.5;color:#bacbd5;font-size:13px}.homevisit697 .service-call-button,.homevisit697 .service-booking-button{font-size:12px;line-height:1.5;letter-spacing:1px;min-height:52px;padding:16px 22px;white-space:normal;display:inline-flex;align-items:center;justify-content:center;margin:6px 0 0}.hv-price .service-booking-button{width:100%}.hv-emergency{padding:20px 26px;border-left:3px solid #d9b35d;background:#0d2637}.hv-emergency strong{font-size:19px;color:#f1d58d}.homevisit697 .hv-emergency p{margin:8px 0 0;font-size:15px}.hv-jump{display:flex;gap:28px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #304a5c;font-size:14px}.hv-section{padding:48px 0;border-bottom:1px solid #304a5c;scroll-margin-top:100px}.hv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.hv-grid article{padding:26px;background:#0e293c;border:1px solid #2e4d62;border-radius:6px}.hv-number{font-size:14px;color:#e5c16e;letter-spacing:2px}.homevisit697 .hv-grid p{font-size:16px;margin:0}.hv-purpose{display:grid;grid-template-columns:1fr 1.25fr;gap:64px}.hv-faq details{padding:21px 0;border-bottom:1px solid #304a5c}.hv-faq summary{font-size:21px;line-height:1.4;cursor:pointer;color:#f0ece2}.homevisit697 .hv-faq p{max-width:850px;margin:18px 0 0}.hv-contact{display:grid;grid-template-columns:1.5fr 1fr;gap:32px;align-items:center;background:#102d40;border:1px solid #426074;padding:36px;margin:40px 0 0;border-radius:6px;scroll-margin-top:100px}.homevisit697 .hv-phone{font-size:30px}.homevisit697 .hv-contact h2{margin-bottom:16px}.homevisit697 .hv-contact p{margin:12px 0}.homevisit697 .hv-contact>div:last-child{border-left:1px solid #426074;padding-left:32px}.v36-final{display:none!important}
+@media(max-width:900px){.homevisit697{padding-top:110px!important}.hv-hero{gap:28px;grid-template-columns:1.2fr 1fr}.hv-price{padding:24px}.hv-grid{gap:14px}.hv-grid article{padding:20px}.hv-purpose{gap:28px}.hv-contact{padding:28px}.homevisit697 h1{font-size:40px}}
+@media(max-width:600px){.homevisit697{padding-top:94px!important}.homevisit697 .breadcrumbs{font-size:11px;margin-bottom:26px;gap:7px}.hv-hero,.hv-purpose,.hv-contact{grid-template-columns:1fr;gap:26px}.hv-hero{padding:0 0 26px}.homevisit697 h1{font-size:36px;margin:12px 0 20px}.homevisit697 h2{font-size:30px}.homevisit697 .hv-lead{font-size:19px}.homevisit697 p{font-size:17px;line-height:1.65}.hv-price{padding:24px}.hv-price strong{font-size:40px}.hv-emergency{padding:19px}.hv-jump{gap:12px;flex-direction:column;padding:22px 0}.hv-section{padding:34px 0}.hv-grid{grid-template-columns:1fr;gap:14px}.hv-grid article{padding:22px}.homevisit697 h3{font-size:23px;margin:10px 0}.hv-purpose{gap:0}.hv-faq summary{font-size:19px}.hv-contact{padding:24px;margin-top:28px}.homevisit697 .hv-contact>div:last-child{border-left:0;border-top:1px solid #426074;padding:20px 0 0}.homevisit697 .hv-phone{font-size:27px}.homevisit697 .service-call-button{width:100%}}
+.v36-final-sub { display: none !important; } .modal-checkbox input[type="checkbox"] { appearance: auto !important; position: static !important; opacity: 1 !important; width: 18px !important; height: 18px !important; display: inline-block !important; flex: 0 0 18px; } .modal-overlay .modal-close { z-index: 2; } .cookie-consent:not(.cookie-consent--visible) { display: none; } html, body, .__wrapper { min-width: 0 !important; }
+@media(max-width:600px){body:has(.homevisit697) .cookie-consent{padding:10px 30px 10px 12px!important}body:has(.homevisit697) .cookie-consent__container{display:flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;padding:0!important;width:100%!important}body:has(.homevisit697) .cookie-consent__text{min-width:0!important;font-size:12px!important;line-height:1.4!important;flex:1}body:has(.homevisit697) .cookie-consent__button{min-height:44px!important;padding:8px 10px!important;margin:0!important;width:auto!important;flex:0 0 auto;font-size:12px!important}body:has(.homevisit697) .cookie-consent__close{top:4px!important;right:2px!important}}
+@media(max-width:600px){body:has(.homevisit697) #whatsapp-icon.fixed-whatsapp{display:none!important}}
+`}</style>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"WebPage\", \"@id\": \"https://amadeya26.ru/vyezd-vracha-narkologa-na-dom/\", \"url\": \"https://amadeya26.ru/vyezd-vracha-narkologa-na-dom/\", \"name\": \"\\u0412\\u044b\\u0435\\u0437\\u0434 \\u0432\\u0440\\u0430\\u0447\\u0430-\\u043d\\u0430\\u0440\\u043a\\u043e\\u043b\\u043e\\u0433\\u0430 \\u043d\\u0430 \\u0434\\u043e\\u043c - \\u041c\\u0435\\u0434\\u0438\\u0446\\u0438\\u043d\\u0441\\u043a\\u0438\\u0439 \\u0446\\u0435\\u043d\\u0442\\u0440 \\u0410\\u043c\\u0430\\u0434\\u0435\\u044f \\u0432 \\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u0435\", \"isPartOf\": {\"@id\": \"https://amadeya26.ru/#website\"}, \"breadcrumb\": {\"@id\": \"https://amadeya26.ru/vyezd-vracha-narkologa-na-dom/#breadcrumb\"}, \"inLanguage\": \"ru-RU\", \"potentialAction\": [{\"@type\": \"ReadAction\", \"target\": [\"https://amadeya26.ru/vyezd-vracha-narkologa-na-dom/\"]}]}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://amadeya26.ru/vyezd-vracha-narkologa-na-dom/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"\\u0413\\u043b\\u0430\\u0432\\u043d\\u0430\\u044f \\u0441\\u0442\\u0440\\u0430\\u043d\\u0438\\u0446\\u0430\", \"item\": \"https://amadeya26.ru/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"\\u0412\\u044b\\u0435\\u0437\\u0434 \\u0432\\u0440\\u0430\\u0447\\u0430-\\u043d\\u0430\\u0440\\u043a\\u043e\\u043b\\u043e\\u0433\\u0430 \\u043d\\u0430 \\u0434\\u043e\\u043c\"}]}, {\"@type\": \"WebSite\", \"@id\": \"https://amadeya26.ru/#website\", \"url\": \"https://amadeya26.ru/\", \"name\": \"\\u041c\\u0435\\u0434\\u0438\\u0446\\u0438\\u043d\\u0441\\u043a\\u0438\\u0439 \\u0446\\u0435\\u043d\\u0442\\u0440 \\u0410\\u043c\\u0430\\u0434\\u0435\\u044f \\u0432 \\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u0435\", \"publisher\": {\"@id\": \"https://amadeya26.ru/#organization\"}, \"inLanguage\": \"ru-RU\"}, {\"@type\": \"Organization\", \"@id\": \"https://amadeya26.ru/#organization\", \"name\": \"\\u041c\\u0435\\u0434\\u0438\\u0446\\u0438\\u043d\\u0441\\u043a\\u0438\\u0439 \\u0446\\u0435\\u043d\\u0442\\u0440 \\u0410\\u043c\\u0430\\u0434\\u0435\\u044f \\u0432 \\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u0435\", \"url\": \"https://amadeya26.ru/\", \"logo\": {\"@type\": \"ImageObject\", \"inLanguage\": \"ru-RU\", \"@id\": \"https://amadeya26.ru/#/schema/logo/image/\", \"url\": \"https://amadeya26.ru/wp-content/uploads/2022/10/LOGO12.png\", \"contentUrl\": \"https://amadeya26.ru/wp-content/uploads/2022/10/LOGO12.png\", \"width\": 68, \"height\": 68, \"caption\": \"\\u041c\\u0435\\u0434\\u0438\\u0446\\u0438\\u043d\\u0441\\u043a\\u0438\\u0439 \\u0446\\u0435\\u043d\\u0442\\u0440 \\u0410\\u043c\\u0430\\u0434\\u0435\\u044f \\u0432 \\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u0435\"}, \"image\": {\"@id\": \"https://amadeya26.ru/#/schema/logo/image/\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"MedicalClinic\", \"name\": \"\\u041c\\u0435\\u0434\\u0438\\u0446\\u0438\\u043d\\u0441\\u043a\\u0438\\u0439 \\u0446\\u0435\\u043d\\u0442\\u0440 \\u0410\\u043c\\u0430\\u0434\\u0435\\u044f \\u0432 \\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u0435\", \"url\": \"https://amadeya26.ru/\", \"telephone\": \"+7 (988) 864-10-10\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"\\u0433. \\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u044c, \\u0443\\u043b. 45 \\u043f\\u0430\\u0440\\u0430\\u043b\\u043b\\u0435\\u043b\\u044c, 2\", \"addressLocality\": \"\\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u044c\", \"addressCountry\": \"RU\"}, \"openingHours\": [\"\\u043f\\u043d-\\u0441\\u0431: 7:30-20:00, \\u0432\\u0441: 7:30-13:00\"], \"image\": \"https://amadeya26.ru/wp-content/themes/amadeya-redesign/assets/img/logo.png\", \"sameAs\": []}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"MedicalService\", \"name\": \"\\u0412\\u044b\\u0435\\u0437\\u0434 \\u0432\\u0440\\u0430\\u0447\\u0430-\\u043d\\u0430\\u0440\\u043a\\u043e\\u043b\\u043e\\u0433\\u0430 \\u043d\\u0430 \\u0434\\u043e\\u043c\", \"areaServed\": \"\\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u044c\", \"availableChannel\": {\"@type\": \"ServiceChannel\", \"serviceUrl\": \"https://amadeya26.ru/vyezd-vracha-narkologa-na-dom/\"}, \"provider\": {\"@type\": \"MedicalClinic\", \"name\": \"\\u041c\\u0435\\u0434\\u0438\\u0446\\u0438\\u043d\\u0441\\u043a\\u0438\\u0439 \\u0446\\u0435\\u043d\\u0442\\u0440 \\u0410\\u043c\\u0430\\u0434\\u0435\\u044f \\u0432 \\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u0435\", \"telephone\": \"+7 (988) 864-10-10\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"\\u0433. \\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u044c, \\u0443\\u043b. 45 \\u043f\\u0430\\u0440\\u0430\\u043b\\u043b\\u0435\\u043b\\u044c, 2\", \"addressLocality\": \"\\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u044c\", \"addressCountry\": \"RU\"}}}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"\\u0412\\u044b\\u0435\\u0437\\u0434 \\u0432\\u0440\\u0430\\u0447\\u0430-\\u043d\\u0430\\u0440\\u043a\\u043e\\u043b\\u043e\\u0433\\u0430 \\u043d\\u0430 \\u0434\\u043e\\u043c\", \"areaServed\": \"\\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u044c\", \"availableChannel\": {\"@type\": \"ServiceChannel\", \"serviceUrl\": \"https://amadeya26.ru/vyezd-vracha-narkologa-na-dom/\"}, \"provider\": {\"@type\": \"MedicalClinic\", \"name\": \"\\u041c\\u0435\\u0434\\u0438\\u0446\\u0438\\u043d\\u0441\\u043a\\u0438\\u0439 \\u0446\\u0435\\u043d\\u0442\\u0440 \\u0410\\u043c\\u0430\\u0434\\u0435\\u044f \\u0432 \\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u0435\", \"telephone\": \"+7 (988) 864-10-10\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"\\u0433. \\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u044c, \\u0443\\u043b. 45 \\u043f\\u0430\\u0440\\u0430\\u043b\\u043b\\u0435\\u043b\\u044c, 2\", \"addressLocality\": \"\\u0421\\u0442\\u0430\\u0432\\u0440\\u043e\\u043f\\u043e\\u043b\\u044c\", \"addressCountry\": \"RU\"}}}" }} />
       <div dangerouslySetInnerHTML={{ __html: pageContent }} />
     </>
   );

@@ -58,6 +58,13 @@ const nextConfig: NextConfig = {
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
         ],
       },
+      {
+        source: "/podderzhka-uchastnikov-svo/",
+        headers: [
+          { key: "Referrer-Policy", value: "no-referrer" },
+          { key: "Content-Security-Policy", value: "script-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; frame-src 'self'; form-action 'self'" },
+        ],
+      },
       /* Кэш статики (PSI 24.08: «неэффективный период хранения кеша», 73KiB).
          Имена производных контент-стабильны; JS темы версионируем ?ver= при правках. */
       {

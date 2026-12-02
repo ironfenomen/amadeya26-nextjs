@@ -92,11 +92,16 @@ export async function POST(req: NextRequest) {
     }
 
     const phone = String(body.phone ?? "").trim();
-    if (!phone) {
+    const digits = phone.replace(/\D/g, "");
+    if (typeof body.phone !== "string" || !/^\+?[\d\s()\-]+$/.test(phone) || digits.length < 10 || digits.length > 15) {
       return NextResponse.json(
         { ok: false, error: "PHONE_REQUIRED" },
         { status: 400 },
       );
+    }
+
+    if (body.privacy_agreement !== true) {
+      return NextResponse.json({ ok: false, error: "CONSENT_REQUIRED" }, { status: 400 });
     }
 
     const pageUrl =

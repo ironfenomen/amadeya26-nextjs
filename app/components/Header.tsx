@@ -1,6 +1,12 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+import { isPhysicianPath } from "@/lib/physician-paths";
+
 /* AMADEYA26 Header — Core-shell разметка (классы Web Core: .header/.nav/.menu-wrapper),
    содержимое — взрослой Амадеи. Поведение: ov-lite.js (бургер) + world.js (Core, меню v2.1). */
 export default function Header() {
+  const physician = isPhysicianPath(usePathname());
   return (
     <div dangerouslySetInnerHTML={{ __html: `<header>
       <div class="header">
@@ -17,7 +23,7 @@ export default function Header() {
 
               <div class="header-item header-item-social">
                 <a class="social s-wt" href="https://wa.me/+79888641010" aria-label="Написать в WhatsApp"></a>
-                <a class="social s-tg" href="https://t.me/+79888641010" aria-label="Написать в Telegram"></a>
+                <a class="social s-tg" href="https://t.me/amadeyastav" aria-label="Написать в Telegram"></a>
               </div>
 
               <div class="header-item header-item-phones">
@@ -28,7 +34,7 @@ export default function Header() {
               </div>
 
               <div class="header-item header-item-button">
-                <a class="button" href="javascript:;" id="cta-link">Вызвать врача</a>
+                ${physician ? '<a class="button" href="tel:+79888641010">Записаться по телефону</a>' : '<a class="button" href="javascript:;" id="cta-link">Вызвать врача</a>'}
               </div>
 
               <div class="header-item header-menu-button __wn1024">

@@ -1,0 +1,64 @@
+{
+  "name": "Фоменко Оксана Анатольевна",
+  "path": "/speczialisty/fomenko-oksana-anatolevna/",
+  "photo": "/doctors/fomenko-oksana-anatolevna/portrait",
+  "profile": "https://prodoctorov.ru/stavropol/vrach/361490-fomenko/",
+  "booking": "https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&employeeId=361490&source=4",
+  "age": "Дети и взрослые",
+  "experience": "22 года",
+  "education": [
+    {
+      "year": 2004,
+      "subject": "Лечебное дело",
+      "school": "Курский государственный медицинский университет",
+      "kind": "Базовое образование",
+      "training": false
+    }
+  ],
+  "specialty": "Дерматолог",
+  "service": {
+    "label": "Первичный приём дерматолога",
+    "price": 3000,
+    "minutes": 20
+  },
+  "summary": "Оксана Анатольевна принимает с угревой сыпью, себореей, выпадением волос, бородавками и грибковыми поражениями кожи.",
+  "directions": [
+    {
+      "href": "/priem-dermatologa-v-stavropole-klini/",
+      "title": "Дерматология"
+    }
+  ],
+  "consultationNotes": [],
+  "qualifications": [
+    "дерматолог",
+    "детский дерматолог",
+    "венеролог"
+  ],
+  "specialties": [
+    "дерматолог",
+    "детский дерматолог"
+  ],
+  "practice": [
+    {
+      "title": "Кожа и волосы",
+      "items": [
+        "Акне или себорея, повторяющиеся воспалительные высыпания.",
+        "Выпадение волос, грибковые поражения кожи и бородавки."
+      ]
+    }
+  ],
+  "consultations": [
+    {
+      "key": "service-4992",
+      "specialty": "дерматолог",
+      "label": "Первичный приём дерматолога",
+      "visitType": "primary",
+      "age": "Дети и взрослые",
+      "price": 3000,
+      "minutes": 20
+    }
+  ],
+  "procedures": [],
+  "featured": "service-4992",
+  "reviews": []
+}

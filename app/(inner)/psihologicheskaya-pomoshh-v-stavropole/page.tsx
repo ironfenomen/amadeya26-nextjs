@@ -107,7 +107,7 @@ const pageContent = `<main class="page-content service-page">
                         </div>
                         <div class="specialist-info">
                             <h3 class="specialist-name">Лаврентьев Илья Дмитриевич</h3>
-                            <p class="specialist-title">Клинический психолог, психолог</p>
+                            <p class="specialist-title">Гипнолог, клинический психолог</p>
                             <p class="specialist-experience">Стаж 10 лет</p>
                         </div>
                     </div>

@@ -41,7 +41,7 @@ const THEME_JS = [
   "/wp-content/themes/amadeya-redesign/assets/js/carousel.js?ver=1.0.0",
   "/wp-content/themes/amadeya-redesign/assets/js/carousel-booking.js?ver=1.0.0",
   "/wp-content/themes/amadeya-redesign/assets/js/cookie-consent.js?ver=1.0.1",
-  "/wp-content/themes/amadeya-redesign/assets/js/modal-form.js?ver=1.0.2",
+  "/wp-content/themes/amadeya-redesign/assets/js/modal-form.js?ver=20261201-program",
   "/wp-content/themes/amadeya-redesign/assets/js/medflex-integration.js?ver=1.0.1",
   "/wp-content/themes/amadeya-redesign/assets/js/specialist-list.js?ver=1.0.0",
 ];
@@ -53,6 +53,7 @@ const INIT_HOME = `(function(){var tries=0;function init(){try{if(!window.Swiper
    события до загрузки копятся в очереди ym.a (паттерн детокса 21.08). */
 const METRIKA_BLOCK = `<!-- Yandex.Metrika counter -->
 <script type="text/javascript">
+    if (location.pathname.replace(/\\/$/, "") !== "/podderzhka-uchastnikov-svo" && !location.pathname.startsWith("/speczialisty/kirchanova-yuliya-stanislavovna")) {
     (function(m,e,t,r,i,k,a){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
@@ -68,6 +69,7 @@ const METRIKA_BLOCK = `<!-- Yandex.Metrika counter -->
         else { setTimeout(m.__ymLoad, 4000); }
     })(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
     ym(91506218,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+    }
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/91506218" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->`;
@@ -139,7 +141,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </Script>
 
         <Script id="v36-site-config" strategy="afterInteractive">
-          {`window.__V36_SITE__=${JSON.stringify(V36_SITE)};`}
+          {`window.__V36_SITE__=${JSON.stringify(V36_SITE)};if(document.querySelector('.doctor-profile')){window.__V36_SITE__.addrHtml=window.__V36_SITE__.addrHtml.split('<br>')[0]+'<br>Пн–Сб 08:00–20:00, Вс 09:00–15:00';}`}
         </Script>
         <Script id="v36-world" strategy="afterInteractive">
           {WORLD_JS}

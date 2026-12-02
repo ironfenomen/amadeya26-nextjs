@@ -1,13 +1,21 @@
+"use client";
+
+import { usePathname } from "next/navigation";
+import { isPhysicianPath } from "@/lib/physician-paths";
+
 /* AMADEYA26 Footer — Core-shell разметка (v36-final CTA + footer-items грамматика детокса),
    содержимое — взрослой Амадеи. Cookie: один баннер (.cookie-consent + cookie-consent.js),
    WP-плагин cookie-notice удалён (presentation layer; поведение сохранено). */
 export default function Footer() {
+  const pathname = usePathname();
+  const physician = isPhysicianPath(pathname);
+  const omitServiceCTA = pathname?.replace(/\/$/, "") === "/podderzhka-uchastnikov-svo" || physician || pathname?.replace(/\/$/, "") === "/vyezd-vracha-narkologa-na-dom";
   return (
     <div dangerouslySetInnerHTML={{ __html: `<footer data-gx="50%" data-gy="50%" data-ms=".85" data-mo=".11">
       <div class="__container">
         <div class="__side-padding">
           <div class="footer">
-            <div class="v36-final">
+            ${omitServiceCTA ? "" : `<div class="v36-final">
               <h2 class="v36-final-title">Опишите, <em>что происходит</em></h2>
               <p class="v36-final-sub">Администратор перезвонит в течение 15 минут, уточнит проблему<br>и состояние и поможет подобрать специалиста и необходимые услуги.</p>
               <div class="v36-final-acts">
@@ -15,7 +23,7 @@ export default function Footer() {
                 <a class="v36-btn v36-btn-w" href="tel:+79888641010">Позвонить</a>
               </div>
               <a class="v36-final-phone" href="tel:+79888641010">8 (988) 864-10-10</a>
-            </div>
+            </div>`}
 
             <div class="footer-items __line-blocks _column _row-w1024">
               <div class="footer-item footer-logo">
@@ -32,13 +40,13 @@ export default function Footer() {
                 <p><a class="footer-phone" href="tel:+79888641010">8 (988) 864-10-10</a></p>
                 <p>г. Ставрополь, ул. 45 параллель, 2</p>
                 <p><a class="footer-email" href="mailto:litehstavlab@gmail.com">litehstavlab@gmail.com</a></p>
-                <p>Режим работы: пн-сб: 7:30–20:00, вс: 7:30–13:00</p>
+                <p>Режим работы: ${physician ? "Пн–Сб 08:00–20:00, Вс 09:00–15:00" : "пн-сб: 7:30–20:00, вс: 7:30–13:00"}</p>
               </div>
 
               <div class="footer-item footer-item-menu">
                 <div class="footer-item-social">
                   <a class="social s-wt" href="https://wa.me/+79888641010" aria-label="Написать в WhatsApp"></a>
-                  <a class="social s-tg" href="https://t.me/+79888641010" aria-label="Написать в Telegram"></a>
+                  <a class="social s-tg" href="https://t.me/amadeyastav" aria-label="Написать в Telegram"></a>
                 </div>
               </div>
             </div>
@@ -47,6 +55,7 @@ export default function Footer() {
               <div class="footer-copyright">© 2026, «Амадея»</div>
               <div class="footer-low-menu">
                 <a href="/privacy/" target="_blank">Политики обработки персональных данных</a>
+                <a href="/podderzhka-uchastnikov-svo/">Социальная программа «Рядом с вами»</a>
                 <a href="/personal-data-consent/" target="_blank">Согласие на обработку персональных данных</a>
                 <a href="/cookie-policy/" target="_blank">Политика использования cookie</a>
               </div>

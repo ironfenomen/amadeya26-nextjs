@@ -15,15 +15,15 @@ const pageContent = `
 <p>ул. 45-я Параллель, 2, Ставрополь.</p>
 <p>Ставропольский край, 355011</p>
 <h2>Телефон и e-mail</h2>
-<p><a href="tel:+380441234567">+7 (988) 864-10-10</a></p>
+<p><a href="tel:+79888641010">+7 (988) 864-10-10</a></p>
 <p><a href="mailto:litehstavlab@gmail.com">litehstavlab@gmail.com</a></p>
 <h2>Соц.сети и мессенджеры</h2>
 <div class="a26-contacts-social">
 					<a class="a26-soc a26-soc--wt" href="https://wa.me/79888641010" target="_blank" rel="noopener">Whatsapp</a>
-					<a class="a26-soc a26-soc--tg" href="https://t.me/liteh_stav_lab" target="_blank" rel="noopener">Telegram</a>
-					<a class="a26-soc a26-soc--vk" href="https://vk.com/litehstavlab" target="_blank" rel="noopener">Vk</a>
+					<a class="a26-soc a26-soc--tg" href="https://t.me/amadeyastav" target="_blank" rel="noopener">Telegram</a>
+					<a class="a26-soc a26-soc--vk" href="https://vk.ru/amadeya26" target="_blank" rel="noopener">Vk</a>
 </div>
-<p>			<iframe loading="lazy" title="Карта проезда — Медицинский центр Амадея" src="https://yandex.ru/map-widget/v1/?um=constructor%3A04d5da944667e458e6c1e125894c012662d627fa15e09ad9f11f2f612627fd23&amp;source=constructor" width="500" height="720" frameborder="0"></iframe>		</p>
+<p>			<iframe loading="lazy" title="Карта проезда — Медицинский центр Амадея" src="/map/?lon=41.92077451363291&amp;lat=44.998395798918835&amp;zoom=20&amp;markerLon=41.921482&amp;markerLat=44.998299&amp;title=%D0%A1%D1%82%D0%B0%D0%B2%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2045-%D1%8F%20%D0%9F%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D1%8C%2C%202&amp;address=%D1%83%D0%BB.%2045-%D1%8F%20%D0%9F%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D1%8C%2C%202%2C%20%D0%A1%D1%82%D0%B0%D0%B2%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C" width="500" height="720" frameborder="0"></iframe>		</p>
 
 <p>			<a href="https://prodoctorov.ru/stavropol/set/4874-laboratoriya-_liteh/" target="_blank" rel="noopener"><br />
 <img referrerpolicy="no-referrer" loading="lazy" decoding="async" src="/images/ext/pd-recommend-amadeya-240.png" title="ПроДокторов - Лаборатория «Литех», Ставрополь" alt="ПроДокторов - Лаборатория «Литех», Ставрополь" ></a>		</p><p>Номер лицензии: Л041-01197-26/00327766</p>

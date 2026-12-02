@@ -8,6 +8,12 @@
     const acknowledgedResponses = new WeakSet();
 
     // Конфигурация
+    const programPage = location.pathname.replace(/\/$/, '') === '/podderzhka-uchastnikov-svo';
+    function programGoal(event) {
+        fetch('/api/site-event/', { method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer',
+            headers: { 'X-Site-Event': event }, keepalive: true }).catch(() => {});
+    }
+
     const config = {
         webhookUrl: window.siteConfig?.bitrixWebhookUrl || '/api/lead/', // заявки → Telegram-бот (Next API route)
         privacyPolicyUrl: window.siteConfig?.privacyPolicyUrl || '/privacy-policy/', // Ссылка на политику конфиденциальности
@@ -22,6 +28,7 @@
     let modalForm = null;
     let modalSuccess = null;
     let modalError = null;
+    let consentPointerActive = false;
     // Inline form refs
     let inlineForm = null;
     let inlineSuccess = null;
@@ -29,6 +36,12 @@
 
     // Инициализация
     function init() {
+        if (programPage) {
+            programGoal('program_view');
+            document.addEventListener('click', event => {
+                if (event.target.closest('a[href^="tel:"]')) programGoal('phone_click');
+            });
+        }
         createModalHTML();
         cacheUtmFromLocation();
         bindEvents();
@@ -36,6 +49,7 @@
 
     // Считывание и кеширование UTM из URL
     function cacheUtmFromLocation() {
+        if (programPage) return;
         try {
             const params = new URLSearchParams(window.location.search);
             const keys = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
@@ -54,6 +68,7 @@
     }
 
     function getCachedUtm() {
+        if (programPage) return {};
         try {
             const raw = localStorage.getItem('amadeya_utm');
             return raw ? JSON.parse(raw) : {};
@@ -61,7 +76,7 @@
     }
 
     function sendUtmBeaconIfConfigured(extra) {
-        if (!config.utmCollectorUrl) return;
+        if (programPage || !config.utmCollectorUrl) return;
         try {
             const urlObj = new URL(config.utmCollectorUrl);
             const utm = getCachedUtm();
@@ -86,7 +101,7 @@
 
                 <!-- Форма -->
                 <div class="modal-form-container">
-                    <h2 class="modal-title">Вызвать врача</h2>
+                    <h2 class="modal-title">${programPage ? "Запись на приём" : "Вызвать врача"}</h2>
                     <div class="modal-error" id="modal-error"></div>
                     <form class="ym-hide-content modal-form" id="doctor-call-form">
                         <div class="form-group">
@@ -99,10 +114,10 @@
                         </div>
                         <div class="modal-checkbox">
                             <input class="ym-disable-keys ym-hide-content" type="checkbox" id="privacy-agreement" name="privacy_agreement" required>
-                            <label for="privacy-agreement">
+                            <label for="privacy-agreement">${programPage ? 'Даю <a href="/personal-data-consent/" target="_blank" rel="noopener">согласие на обработку персональных данных</a> для обратного звонка.' : `
                                 Нажимая "отправить" вы принимаете
                                 <a href="${config.privacyPolicyUrl}" target="_blank">политику конфиденциальности</a>
-                            </label>
+                            `}</label>
                         </div>
                         <button type="submit" class="modal-submit">Отправить</button>
                     </form>
@@ -205,6 +220,13 @@
             });
         }
 
+        // Do not move consent between pointerdown and pointerup by inserting blur errors.
+        document.addEventListener('pointerdown', (e) => {
+            consentPointerActive = !!e.target.closest('.modal-checkbox, #inline-callback-form .checkbox');
+        });
+        document.addEventListener('pointerup', () => { consentPointerActive = false; });
+        document.addEventListener('pointercancel', () => { consentPointerActive = false; });
+
         // Валидация в реальном времени
         const inputs = modalForm.querySelectorAll('input[required]');
         inputs.forEach(input => {
@@ -215,6 +237,12 @@
 
     // Открытие модального окна
     function openModal() {
+        if (programPage && !modalOverlay.classList.contains('active')) {
+            programGoal('booking_click');
+            modalOverlay.setAttribute('role','dialog');
+            modalOverlay.setAttribute('aria-modal','true');
+            modalOverlay.setAttribute('aria-label','Запись на приём');
+        }
         modalOverlay.classList.add('active');
         document.body.style.overflow = 'hidden';
 
@@ -334,7 +362,11 @@
                 // Only our backend's explicit delivered acknowledgement, not HTTP status/Bitrix camouflage.
                 try {
                     const receipt = await response.clone().json();
-                    if (receipt.analyticsAccepted === true && !acknowledgedResponses.has(response) && typeof window.ym === 'function') {
+                    if (programPage && receipt.analyticsAccepted === true && !acknowledgedResponses.has(response)) {
+                        acknowledgedResponses.add(response);
+                        programGoal('form_success');
+                    }
+                    if (!programPage && receipt.analyticsAccepted === true && !acknowledgedResponses.has(response) && typeof window.ym === 'function') {
                         acknowledgedResponses.add(response);
                         window.ym(91506218, 'reachGoal', 'form_success');
                     }
@@ -438,6 +470,7 @@
     }
 
     function validateInlineField(e) {
+        if (consentPointerActive || e.relatedTarget?.id === 'inline-privacy') return;
         const field = e.target;
         const value = field.value.trim();
         if (field.hasAttribute('required') && !value) {
@@ -481,6 +514,7 @@
 
     // Валидация отдельного поля
     function validateField(e) {
+        if (consentPointerActive || e.relatedTarget?.id === 'privacy-agreement') return;
         const field = e.target;
         const value = field.value.trim();
 
@@ -555,6 +589,7 @@
 
     // Отправка данных на вебхук
     function sendToWebhook(data) {
+        if (programPage) config.webhookUrl = '/api/lead/';
         const submitButton = modalForm.querySelector('.modal-submit');
         const originalText = submitButton.textContent;
 
@@ -614,7 +649,11 @@
                 // Only our backend's explicit delivered acknowledgement, not HTTP status/Bitrix camouflage.
                 try {
                     const receipt = await response.clone().json();
-                    if (receipt.analyticsAccepted === true && !acknowledgedResponses.has(response) && typeof window.ym === 'function') {
+                    if (programPage && receipt.analyticsAccepted === true && !acknowledgedResponses.has(response)) {
+                        acknowledgedResponses.add(response);
+                        programGoal('form_success');
+                    }
+                    if (!programPage && receipt.analyticsAccepted === true && !acknowledgedResponses.has(response) && typeof window.ym === 'function') {
                         acknowledgedResponses.add(response);
                         window.ym(91506218, 'reachGoal', 'form_success');
                     }

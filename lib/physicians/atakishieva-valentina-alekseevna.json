@@ -1,0 +1,64 @@
+{
+  "name": "Атакишиева Валентина Алексеевна",
+  "path": "/speczialisty/atakishieva-valentina-alekseevna/",
+  "photo": "/doctors/atakishieva-valentina-alekseevna/portrait",
+  "profile": "https://prodoctorov.ru/stavropol/vrach/1064637-atakishieva/",
+  "booking": "https://booking.medflex.ru/?user=d08403255205cfe5edb04db2691b5e68&employeeId=1064637",
+  "age": "До 18 лет",
+  "experience": "3 года",
+  "education": [
+    {
+      "year": 2023,
+      "subject": "Педиатрия",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Повышение квалификации",
+      "training": true
+    },
+    {
+      "year": 2023,
+      "subject": "Педиатрия",
+      "school": "Ставропольский государственный медицинский университет (СтГМУ)",
+      "kind": "Базовое образование",
+      "training": false
+    }
+  ],
+  "specialty": "Педиатр",
+  "service": null,
+  "summary": "Валентина Алексеевна ведёт педиатрический приём детей до 18 лет, в том числе при кашле, насморке и вопросах о росте и питании ребёнка.",
+  "directions": [],
+  "consultationNotes": [],
+  "qualifications": [
+    "педиатр"
+  ],
+  "specialties": [
+    "педиатр"
+  ],
+  "practice": [
+    {
+      "title": "Если ребёнок заболел",
+      "items": [
+        "Можно записаться к педиатру, когда ребёнка беспокоит кашель, долго держится насморк или ухудшился аппетит."
+      ]
+    },
+    {
+      "title": "Плановый осмотр",
+      "items": [
+        "На консультации родители могут обсудить прибавку веса и роста малыша или уточнить сроки очередного профилактического осмотра."
+      ]
+    }
+  ],
+  "consultations": [
+    {
+      "key": "consultation-1",
+      "specialty": "педиатр",
+      "label": "Консультация педиатра",
+      "visitType": "",
+      "age": "До 18 лет",
+      "price": null,
+      "minutes": null
+    }
+  ],
+  "procedures": [],
+  "featured": "consultation-1",
+  "reviews": []
+}

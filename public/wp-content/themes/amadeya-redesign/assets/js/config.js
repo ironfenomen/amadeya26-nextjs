@@ -8,6 +8,6 @@
 		phone: "+79888641010",
 		ctaLink: "#appointment",
 		whatsapp: "https://wa.me/+79888641010",
-		telegram: "https://t.me/+79888641010"
+		telegram: "https://t.me/amadeyastav"
 	};
 })();

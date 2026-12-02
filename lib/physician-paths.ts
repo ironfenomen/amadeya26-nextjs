@@ -1,0 +1,41 @@
+const physicianPaths = new Set([
+  "/speczialisty/antashyan-galina-georgievna/",
+  "/speczialisty/atakishieva-valentina-alekseevna/",
+  "/speczialisty/balakina-svetlana-aleksandrovna/",
+  "/speczialisty/bobrova-aleksandra-nikolaevna/",
+  "/speczialisty/bobrovskiy-oleg-gennadevich/",
+  "/speczialisty/borisova-elena-alekseevna/",
+  "/speczialisty/boyunsuzova-zukhra-ruslanovna/",
+  "/speczialisty/boyakhchyan-armine-bakhshievna/",
+  "/speczialisty/zavgorodnyaya-elena-nikolaevna/",
+  "/speczialisty/zadorozhnikova-darya-sergeevna/",
+  "/speczialisty/zaltan-marina-alekseevna/",
+  "/speczialisty/kamolikova-zhanna-anatolevna/",
+  "/speczialisty/kesaonov-aleksandr-igorevich/",
+  "/speczialisty/kron-artyom-vladimirovich/",
+  "/speczialisty/kron-elena-ivanovn/",
+  "/speczialisty/kumratova-natalya-aleksandrovna/",
+  "/speczialisty/lavrentev-ilya-dmitrievich/",
+  "/speczialisty/makhitarov-samvel-mikhaylovich/",
+  "/speczialisty/minin-yuriy-vladimirovich/",
+  "/speczialisty/mozharuk-darya-sergeevna/",
+  "/speczialisty/mutaeva-olga-yurevna/",
+  "/speczialisty/potupchik-andrey-maksimovich/",
+  "/speczialisty/proskurkina-anna-aleksandrovna/",
+  "/speczialisty/puchkova-anastasiya-andreevna/",
+  "/speczialisty/rahmatulina-elena-nikolaevna/",
+  "/speczialisty/rimikhanova-luiza-rimikhanovna/",
+  "/speczialisty/sidelnikova-tamara-asanovna/",
+  "/speczialisty/stepanyan-viktoriya-vladimirovna/",
+  "/speczialisty/stepurina-anna-andreevna/",
+  "/speczialisty/tyapkina-anzhelika-shakhsavarovna/",
+  "/speczialisty/fomenko-oksana-anatolevna/",
+  "/speczialisty/shemyakina-vera-nikolaevna/",
+  "/speczialisty/erkenova-zhanna-alievna/",
+  "/speczialisty/yatsenko-sergey-viktorovich/",
+  "/speczialisty/kirchanova-yuliya-stanislavovna/"
+]);
+
+export function isPhysicianPath(path: string | null) {
+  return physicianPaths.has((path ?? "").replace(/\/$/, "") + "/");
+}

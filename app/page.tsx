@@ -363,7 +363,7 @@ const pageContent = `<main>
                                 <div class="people-item-photo"><img loading="lazy" decoding="async" src="/wp-content/themes/amadeya-redesign/assets/img/lavrentev-480.webp" alt="Врач Лаврентьев Илья Дмитриевич"></div>
                                 <div class="people-item-desc">
                                     <div class="people-item-name"><span>Лаврентьев</span><span>Илья Дмитриевич</span></div>
-                                    <div class="people-item-spec">Клинический психолог, психолог</div>
+                                    <div class="people-item-spec">Гипнолог, клинический психолог</div>
                                     <div class="people-item-exp">Стаж 10 лет</div>
                                 </div>
                                 <a class="overlink" href="/speczialisty/" aria-label="Подробнее: Лаврентьев Илья Дмитриевич"></a>
@@ -434,7 +434,7 @@ const pageContent = `<main>
                         </div>
                     </div>
                     <div class="map-wrap">
-                        <iframe loading="lazy" title="Карта проезда — Медицинский центр Амадея" data-src="https://yandex.ru/map-widget/v1/?um=constructor%3A83bc031fae9b9b52a046f0b9659520fe4a9940e7803a9ad20b0bac4a52889c5a&amp;source=constructor" width="100%" height="100%" frameborder="0"></iframe>
+                        <iframe loading="lazy" title="Карта проезда — Медицинский центр Амадея" data-src="/map/?lon=41.9205870319119&amp;lat=44.998514701252155&amp;zoom=18&amp;markerLon=41.920524&amp;markerLat=44.998495&amp;title=%D0%9A%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0%20%D0%90%D0%BC%D0%B0%D0%B4%D0%B5%D1%8F&amp;address=%D1%83%D0%BB.%2045-%D1%8F%20%D0%9F%D0%B0%D1%80%D0%B0%D0%BB%D0%BB%D0%B5%D0%BB%D1%8C%2C%202%2C%20%D0%A1%D1%82%D0%B0%D0%B2%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C" width="100%" height="100%" frameborder="0"></iframe>
                     </div>
                 </div>
             </div>
